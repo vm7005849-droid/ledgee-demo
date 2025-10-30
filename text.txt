@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Ledgee</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Ledgee</h1>
+    <p>Smart & Simple Accounting for Everyone</p>
+  </header>
+
+  <section id="services">
+    <h2>Our Services</h2>
+    <ul>
+      <li>GST Filing – ₹499/month</li>
+      <li>Bookkeeping – ₹999/month</li>
+      <li>Invoice Management – ₹299/month</li>
+    </ul>
+  </section>
+
+  <section id="feedback">
+    <h2>Client Feedback</h2>
+    <p>“Great experience with Ledgee team!”</p>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: info@ledgee.in</p>
+    <p>Founder: Vikas Mandal</p>
+  </section>
+
+  <footer>© 2025 Ledgee. All rights reserved.</footer>
+</body>
+</html>
